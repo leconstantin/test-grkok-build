@@ -1,19 +1,30 @@
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
+
 export const siteConfig = {
-  description: "Shop all designer clothes in one place.",
-  keywords: ["RwemaHouse", "designer clothes", "fashion", "online store"],
+  description:
+    "Modern visitor management, digital guest check-in, and front-desk security software.",
+  keywords: [
+    "Passly",
+    "visitor management",
+    "visitor attendance",
+    "guest check-in",
+    "digital sign-in",
+    "visitor pass",
+    "front desk software",
+    "SaaS",
+  ],
   links: {
-    email: "mailto:rwemahouse@gmail.com",
-    github: "https://github.com/Rwemahouse",
-    instagram: "https://www.instagram.com/rwemahouse/",
-    linkedin: "https://www.linkedin.com/company/rwemahouse",
-    tiktok: "https://www.tiktok.com/@Rwemahouse",
-    twitter: "https://x.com/rwemahouse",
-    whatsapp: "https://wa.me/250798811779",
+    email: "mailto:hello@passly.app",
+    github: "https://github.com",
+    instagram: "https://instagram.com",
+    linkedin: "https://linkedin.com",
+    tiktok: "https://tiktok.com",
+    twitter: "https://x.com",
+    whatsapp: "https://wa.me",
   },
-  name: "RwemaHouse",
-  ogImage: "http://rwemahouse.com/opengraph-image.png",
-  url: siteUrl || "https://rwemahouse.com",
+  name: "Passly",
+  ogImage: `${siteUrl || "https://passly.app"}/opengraph-image.png`,
+  url: siteUrl || "https://passly.app",
 };
 
 export const META_THEME_COLORS = {
