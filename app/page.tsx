@@ -1,8 +1,9 @@
 import Tasks from "@/features/home/tasks";
-import Image from "next/image";
 
 export default function Home() {
   return (
-   <Tasks />
+    <main className="flex flex-1 items-start justify-center p-6 sm:p-10">
+      <Tasks />
+    </main>
   );
 }
