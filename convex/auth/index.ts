@@ -9,7 +9,7 @@ import {
   username,
 } from "better-auth/plugins";
 import type { DataModel } from "../_generated/dataModel";
-import { env, query } from "../_generated/server";
+import { env } from "../_generated/server";
 import authConfig from "../auth.config";
 import { authComponent } from "./component";
 import { resend, sendEmailVerification, sendOTPVerification } from "./email";
@@ -87,7 +87,3 @@ export const createAuth = (ctx: GenericCtx<DataModel>) => {
 
 // Example function for getting the current user
 // Feel free to edit, omit, etc.
-export const getCurrentUser = query({
-  args: {},
-  handler: async (ctx) => authComponent.getAuthUser(ctx),
-});

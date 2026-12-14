@@ -11,6 +11,7 @@
 import type * as auth_component from "../auth/component.js";
 import type * as auth_email from "../auth/email.js";
 import type * as auth_index from "../auth/index.js";
+import type * as auth_q from "../auth/q.js";
 import type * as emails_components_BaseEmail from "../emails/components/BaseEmail.js";
 import type * as emails_magicLink from "../emails/magicLink.js";
 import type * as emails_resetPassword from "../emails/resetPassword.js";
@@ -30,6 +31,7 @@ declare const fullApi: ApiFromModules<{
   "auth/component": typeof auth_component;
   "auth/email": typeof auth_email;
   "auth/index": typeof auth_index;
+  "auth/q": typeof auth_q;
   "emails/components/BaseEmail": typeof emails_components_BaseEmail;
   "emails/magicLink": typeof emails_magicLink;
   "emails/resetPassword": typeof emails_resetPassword;
